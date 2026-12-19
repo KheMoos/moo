@@ -223,8 +223,8 @@ impl ComputeEngine {
 
         let pipeline_layout = device.create_pipeline_layout(&wgpu::PipelineLayoutDescriptor {
             label: Some("Main Pipeline Layout"),
-            bind_group_layouts: &[&bind_group_layout],
-            push_constant_ranges: &[],
+            bind_group_layouts: &[Some(&bind_group_layout)],
+            immediate_size: 0,
         });
 
         let density_pipeline = device.create_compute_pipeline(&wgpu::ComputePipelineDescriptor {
@@ -299,8 +299,8 @@ impl ComputeEngine {
         });
         let sort_pipeline_layout = device.create_pipeline_layout(&wgpu::PipelineLayoutDescriptor {
             label: Some("Sort Pipeline Layout"),
-            bind_group_layouts: &[&sort_bg_layout],
-            push_constant_ranges: &[],
+            bind_group_layouts: &[Some(&sort_bg_layout)],
+            immediate_size: 0,
         });
         let sort_pipeline = device.create_compute_pipeline(&wgpu::ComputePipelineDescriptor {
             label: Some("Sort"),
