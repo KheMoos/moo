@@ -52,7 +52,7 @@ During the physics-first phase, Khe receives maintenance needed to preserve its 
 
 ## Tracking
 
-- [Moo engine roadmap](https://github.com/KheMoos/Moo/issues/13)
-- [Khe rendering roadmap](https://github.com/KheMoos/Khe/issues/2)
+- [Moo engine roadmap](https://github.com/KheMoos/moo/issues/13)
+- [Khe rendering roadmap](https://github.com/KheMoos/khe/issues/2)
 
 This is the intended architecture and work order. It does not claim that the core/adapter separation or physical validation is already complete.
