@@ -21,7 +21,7 @@ cargo test --workspace --locked
 cargo run -p moo --locked
 ```
 
-The binary requires a compatible GPU backend. Its current demonstration loop has known initialization/stepping defects; its output is not a physics-validation benchmark. The existing automated tests exercise the CPU path.
+The binary requires a compatible GPU backend. Its current demonstration loop has known initialization/stepping defects; its output is not a physics-validation benchmark. The automated tests mostly exercise the CPU path; a few small GPU tests check SPH stepping and neighbor lookup, and skip when no GPU adapter is available.
 
 Optional `grpc` support requires `protoc` during the build. The optional `python` feature remains binding scaffolding.
 

@@ -22,8 +22,8 @@ struct Particle {
 
 @group(0) @binding(0) var<uniform> params: SimParams;
 @group(0) @binding(1) var<storage, read> particles: array<Particle>;
-@group(0) @binding(2) var<storage, read_write> grid_pairs: array<GridPair>;
-@group(0) @binding(3) var<storage, read_write> cell_offsets: array<u32>; // value = start_index
+@group(0) @binding(4) var<storage, read_write> grid_pairs: array<GridPair>;
+@group(0) @binding(5) var<storage, read_write> cell_offsets: array<u32>; // value = start_index
 
 // Helpers
 fn get_cell_id(pos: vec3<f32>, h: f32) -> u32 {
