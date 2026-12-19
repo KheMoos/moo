@@ -6,7 +6,7 @@
 
 **Moo is a Rust general physics engine for real-world simulation and bulk execution.**
 
-Moo develops our own Rust foundation for physical state, laws, materials, constraints, and solvers. Its intended real-world scope includes rigid bodies, fluids, deformable solids, thermal systems, and their interactions. [Khe](https://github.com/KheMoos/Khe) is the companion rendering engine.
+Moo develops our own Rust foundation for physical state, laws, materials, constraints, and solvers. Its intended real-world scope includes rigid bodies, fluids, deformable solids, thermal systems, and their interactions. [Khe](https://github.com/KheMoos/khe) is the companion rendering engine.
 
 ## Current state
 
@@ -30,7 +30,7 @@ Optional `grpc` support requires `protoc` during the build. The optional `python
 - `moo/`: physics library, headless entry point, GPU kernels, and tests.
 - `docs/`: design references and historical development notes.
 
-Rendering and the interactive viewer now live in [KheMoos/Khe](https://github.com/KheMoos/Khe). The previous combined history and release tags remain here. Historical roadmaps describe the former workspace and should not be read as a current capability inventory.
+Rendering and the interactive viewer now live in [KheMoos/khe](https://github.com/KheMoos/khe). The previous combined history and release tags remain here. Historical roadmaps describe the former workspace and should not be read as a current capability inventory.
 
 ## Development direction
 
