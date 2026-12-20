@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/moo-moon-v1.png" alt="Moo icon" width="220">
+  <img src="docs/assets/moo-moon-v2.png" alt="Moo icon" width="220">
 </p>
 
 # Moo
